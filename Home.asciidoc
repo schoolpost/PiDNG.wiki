@@ -1,0 +1,8 @@
+Welcome to the pydng wiki!
+
+Source material derived from:
+
+User: https://github.com/gcolburn
+
+https://github.com/apertus-open-source-cinema/CMV12000_DNG_Writer
+
