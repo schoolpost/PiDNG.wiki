@@ -1,12 +1,5 @@
 Welcome to the pydng wiki!
 
-Source material derived from:
-
-User: https://github.com/gcolburn
-
-https://github.com/apertus-open-source-cinema/CMV12000_DNG_Writer
-
-
 rawExtract() referenced from:
 
 http://picamera.readthedocs.io/en/latest/recipes2.html#raw-bayer-data-captures
